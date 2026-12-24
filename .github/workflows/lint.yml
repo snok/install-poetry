@@ -16,5 +16,5 @@ jobs:
         with:
           path: ~/.cache/pre-commit
           key: key-0
-      - uses: mfinelli/setup-shfmt@v4
+      - uses: mfinelli/setup-shfmt@v5
       - run: pre-commit run --all-files
